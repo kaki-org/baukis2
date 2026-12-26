@@ -8,7 +8,7 @@
 
 ## システム要件・セットアップ
 - Ubuntu 22.04
-- Ruby 4.0.8
+- Ruby 4.1.0
 - PostgreSQL 17
 - Docker（Docker Compose v2）
 

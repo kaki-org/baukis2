@@ -1,6 +1,6 @@
 ARG IMAGE_FILE=ruby
 
-FROM ${IMAGE_FILE}:4.0.10-alpine3.23
+FROM ${IMAGE_FILE}:4.1.0-alpine3.24
 RUN apk --no-cache add \
     build-base \
     bash \

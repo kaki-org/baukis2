@@ -21,4 +21,4 @@ Ruby と gem は Docker コンテナ (web サービス) 内にのみ存在する
 ブランチは main のみ。PR は main ベースで作る。main へのマージごとに Release Drafter がリリースを公開する。
 
 ## 技術スタック
-Ruby 4.0.8 / Rails 8.1 / PostgreSQL 18 / RSpec + Capybara (Playwright) / webpack + pnpm (Shakapacker 不使用) / Stimulus。i18n デフォルトは ja、タイムゾーンは Tokyo。
+Ruby 4.1.0 / Rails 8.1 / PostgreSQL 18 / RSpec + Capybara (Playwright) / webpack + pnpm (Shakapacker 不使用) / Stimulus。i18n デフォルトは ja、タイムゾーンは Tokyo。
