@@ -1,11 +1,11 @@
 name: cache-warmup
 
 # PR のワークフローは pull_request でしか起動しないため、キャッシュが refs/pull/N/merge の
-# スコープに閉じて PR 間で再利用されない。develop のスコープにキャッシュを作り、
-# develop 向けの全 PR から読めるようにする。キー式は各ワークフローと揃えること
+# スコープに閉じて PR 間で再利用されない。main のスコープにキャッシュを作り、
+# main 向けの全 PR から読めるようにする。キー式は各ワークフローと揃えること
 on:
   push:
-    branches: [ develop ]
+    branches: [ main ]
   workflow_dispatch:
 
 concurrency:
@@ -23,8 +23,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # '' は ruby.yml、test は erb-lint.yml / danger.yml、development は rubocop.yml 用
-        bundle-only: [ '', test, development ]
+        # '' は ruby.yml、test は erb-lint.yml / danger.yml、mainment は rubocop.yml 用
+        bundle-only: [ '', test, mainment ]
     steps:
       - uses: actions/checkout@v7
       # setup-ruby のキャッシュキーは BUNDLE_ONLY を含むので、空のときは変数自体を設定しない

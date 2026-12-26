@@ -1,5 +1,0 @@
-[pr-release "branch"]
-    production = main
-    staging = develop
-[pr-release]
-    labels = release

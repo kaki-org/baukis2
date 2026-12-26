@@ -2,6 +2,6 @@
     "nuxt.isNuxtApp": false,
     "kiroAgent.configureMCP": "Disabled",
     "githubPullRequests.ignoredPullRequestBranches": [
-        "develop"
+        "main"
     ]
 }
