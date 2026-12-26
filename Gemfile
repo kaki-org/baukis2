@@ -3,7 +3,7 @@
 source 'https://rubygems.org'
 git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
-ruby '4.0.10'
+ruby '4.1.0'
 gem 'bundler', '~> 4.0'
 
 gem 'importmap-rails'
@@ -19,6 +19,9 @@ gem 'turbo-rails', '>= 2.0.17'
 gem 'packs-rails'
 gem 'packwerk'
 gem 'packwerk-extensions'
+# code_ownership 2.x は Ruby 4.1 で使えない（2.1.1 以降は required_ruby_version が < 4.1.dev、2.1.0 は Rust 拡張のビルドに失敗する）。
+# 4.1 対応版が出たらこの行を削除する
+gem 'code_ownership', '~> 1.39'
 
 # Ruby 4.0.0で標準ライブラリから削除されたため明示的に追加
 gem 'benchmark'

@@ -3,7 +3,7 @@
 このファイルは、Gemini CLI がこのリポジトリ（baukis2）で作業を行う際の、プロジェクト固有の動作指針および技術スタックの定義です。
 
 ## 1. プロジェクト概要
-Baukis2 は、書籍『Ruby on Rails 6 実践ガイド』をベースに、最新の技術スタック（Ruby 4.0 / Rails 8.1）と **Packwerk** によるモジュラーアーキテクチャを採用した顧客管理システムです。
+Baukis2 は、書籍『Ruby on Rails 6 実践ガイド』をベースに、最新の技術スタック（Ruby 4.1 / Rails 8.1）と **Packwerk** によるモジュラーアーキテクチャを採用した顧客管理システムです。
 
 - **3つのインターフェース**:
   - スタッフ (`/`)
@@ -12,7 +12,7 @@ Baukis2 は、書籍『Ruby on Rails 6 実践ガイド』をベースに、最�
 - **アーキテクチャ**: Packwerk によるモジュラーモノリス（`/packs` 下に各機能を分離）
 
 ## 2. 技術スタック
-- **Language/Framework**: Ruby 4.0.8, Rails 8.1.0
+- **Language/Framework**: Ruby 4.1.0, Rails 8.1.0
 - **Database**: PostgreSQL 18.3
 - **Frontend**: Stimulus, Turbo Rails, Webpack
 - **Infrastructure**: Docker Compose
