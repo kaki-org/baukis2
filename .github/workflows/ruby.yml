@@ -147,7 +147,7 @@ jobs:
       - name: Codecov
         if: ${{ !cancelled() && hashFiles('coverage/lcov.info') != '' }}
         continue-on-error: true
-        uses: codecov/codecov-action@v7.1.1
+        uses: codecov/codecov-action@v7.2.0
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
           files: coverage/lcov.info
